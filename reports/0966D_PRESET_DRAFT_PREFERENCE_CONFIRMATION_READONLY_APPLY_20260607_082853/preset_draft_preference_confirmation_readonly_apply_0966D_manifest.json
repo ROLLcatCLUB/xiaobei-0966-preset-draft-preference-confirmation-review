@@ -1,0 +1,22 @@
+{
+  "stage_id": "0966D_PRESET_DRAFT_PREFERENCE_CONFIRMATION_READONLY_APPLY",
+  "final_status": "PASS",
+  "zip_file": "preset_draft_preference_confirmation_readonly_apply_0966D_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_confirmation_readonly_apply_0966D.md",
+    "docs/foundation/preset_draft_preference_confirmation_readonly_apply_0966D.json",
+    "docs/foundation/preset_draft_preference_confirmation_receipt_schema_0966B.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_cancels_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_publish_or_activate_0966C.json",
+    "outputs/preset_draft_preference_confirmation_0966D/readonly_confirmation_receipt_candidates_0966D.json",
+    "scripts/validate_preset_draft_preference_confirmation_readonly_apply_0966D.py",
+    "reports/0966D_PRESET_DRAFT_PREFERENCE_CONFIRMATION_READONLY_APPLY_20260607_082853/preset_draft_preference_confirmation_readonly_apply_0966D_result.json",
+    "reports/0966D_PRESET_DRAFT_PREFERENCE_CONFIRMATION_READONLY_APPLY_20260607_082853/preset_draft_preference_confirmation_readonly_apply_0966D_checklist.json",
+    "reports/0966D_PRESET_DRAFT_PREFERENCE_CONFIRMATION_READONLY_APPLY_20260607_082853/preset_draft_preference_confirmation_readonly_apply_0966D_report.md",
+    "reports/0966D_PRESET_DRAFT_PREFERENCE_CONFIRMATION_READONLY_APPLY_20260607_082853/preset_draft_preference_confirmation_readonly_apply_0966D_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

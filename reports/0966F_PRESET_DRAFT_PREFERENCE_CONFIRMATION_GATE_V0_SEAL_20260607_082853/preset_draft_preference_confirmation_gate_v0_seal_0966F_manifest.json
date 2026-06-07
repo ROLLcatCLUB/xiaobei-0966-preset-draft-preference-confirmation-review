@@ -1,0 +1,24 @@
+{
+  "stage_id": "0966F_PRESET_DRAFT_PREFERENCE_CONFIRMATION_GATE_V0_SEAL",
+  "final_status": "SEALED",
+  "zip_file": "preset_draft_preference_confirmation_gate_v0_seal_0966F_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_confirmation_gate_v0_seal_0966F.md",
+    "docs/foundation/preset_draft_preference_confirmation_gate_v0_seal_0966F.json",
+    "docs/foundation/preset_draft_preference_confirmation_receipt_schema_0966B.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_cancels_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_publish_or_activate_0966C.json",
+    "outputs/preset_draft_preference_confirmation_0966D/readonly_confirmation_receipt_candidates_0966D.json",
+    "outputs/preset_draft_preference_confirmation_0966E/confirmation_gate_smoke_0966E.json",
+    "outputs/preset_draft_preference_confirmation_0966F/confirmation_gate_v0_seal_0966F.json",
+    "scripts/validate_preset_draft_preference_confirmation_gate_v0_seal_0966F.py",
+    "reports/0966F_PRESET_DRAFT_PREFERENCE_CONFIRMATION_GATE_V0_SEAL_20260607_082853/preset_draft_preference_confirmation_gate_v0_seal_0966F_result.json",
+    "reports/0966F_PRESET_DRAFT_PREFERENCE_CONFIRMATION_GATE_V0_SEAL_20260607_082853/preset_draft_preference_confirmation_gate_v0_seal_0966F_checklist.json",
+    "reports/0966F_PRESET_DRAFT_PREFERENCE_CONFIRMATION_GATE_V0_SEAL_20260607_082853/preset_draft_preference_confirmation_gate_v0_seal_0966F_report.md",
+    "reports/0966F_PRESET_DRAFT_PREFERENCE_CONFIRMATION_GATE_V0_SEAL_20260607_082853/preset_draft_preference_confirmation_gate_v0_seal_0966F_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

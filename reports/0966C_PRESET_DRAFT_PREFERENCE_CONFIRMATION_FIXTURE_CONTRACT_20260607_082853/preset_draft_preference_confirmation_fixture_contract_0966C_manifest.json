@@ -1,0 +1,21 @@
+{
+  "stage_id": "0966C_PRESET_DRAFT_PREFERENCE_CONFIRMATION_FIXTURE_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "preset_draft_preference_confirmation_fixture_contract_0966C_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_confirmation_fixture_contract_0966C.md",
+    "docs/foundation/preset_draft_preference_confirmation_fixture_contract_0966C.json",
+    "docs/foundation/preset_draft_preference_confirmation_receipt_schema_0966B.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_cancels_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_draft_preference_selection_0966C.json",
+    "samples/preset_draft_preference_confirmation_0966C/ordinary_teacher_confirms_publish_or_activate_0966C.json",
+    "scripts/validate_preset_draft_preference_confirmation_fixture_contract_0966C.py",
+    "reports/0966C_PRESET_DRAFT_PREFERENCE_CONFIRMATION_FIXTURE_CONTRACT_20260607_082853/preset_draft_preference_confirmation_fixture_contract_0966C_result.json",
+    "reports/0966C_PRESET_DRAFT_PREFERENCE_CONFIRMATION_FIXTURE_CONTRACT_20260607_082853/preset_draft_preference_confirmation_fixture_contract_0966C_checklist.json",
+    "reports/0966C_PRESET_DRAFT_PREFERENCE_CONFIRMATION_FIXTURE_CONTRACT_20260607_082853/preset_draft_preference_confirmation_fixture_contract_0966C_report.md",
+    "reports/0966C_PRESET_DRAFT_PREFERENCE_CONFIRMATION_FIXTURE_CONTRACT_20260607_082853/preset_draft_preference_confirmation_fixture_contract_0966C_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}
